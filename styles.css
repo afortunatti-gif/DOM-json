@@ -1,0 +1,23 @@
+body {
+  font-family: Arial;
+  max-width: 500px;
+  margin: auto;
+}
+
+li {
+  display: flex;
+  gap: 10px;
+  margin: 5px 0;
+}
+
+span {
+  flex: 1;
+}
+
+input[type="text"] {
+  width: 70%;
+}
+
+#error {
+  color: red;
+}
